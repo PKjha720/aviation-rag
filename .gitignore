@@ -15,3 +15,8 @@ ablation/out/arm_b_chunks.json
 ablation/index_*/
 ablation/out/fresh_raw.jsonl
 ablation/out/fresh_raw_v2.jsonl
+
+# ocr-coverage experiment: derived from data/raw (not redistributed)
+ocr_coverage/ocr_raw/
+ocr_coverage/question_pool/pages/
+ocr_coverage/out/samples/

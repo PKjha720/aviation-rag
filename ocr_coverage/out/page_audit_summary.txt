@@ -1,0 +1,25 @@
+Threshold: fewer than 1 non-whitespace characters
+Documents: 43
+Pages: 1969
+Untexted pages: 419 (21.3%)
+Untexted pages that carry at least one image: 403
+Documents with no text at all: 4
+
+Per document (pages, untexted, share), most untexted first:
+  aic_2025_02_tariff_varanasi.pdf: 167 pages, 164 untexted (98%)
+  aic_2025_13_tariff_port_blair.pdf: 150 pages, 149 untexted (99%)
+  circular_aerodromes_2024_01_advisory.pdf: 48 pages, 42 untexted (88%)
+  aic_2026_01_aic_01_of_2026.pdf: 14 pages, 14 untexted (100%)
+  circular_air_nav_2026_01_installation.pdf: 11 pages, 9 untexted (82%)
+  icao_gasp_global_safety_plan.pdf: 52 pages, 9 untexted (17%)
+  aic_2025_15_ophthalmological_disorders.pdf: 7 pages, 7 untexted (100%)
+  aic_2025_16_hypertension_civil_aircrew.pdf: 7 pages, 7 untexted (100%)
+  icao_doc9859_safety_management_manual.pdf: 182 pages, 7 untexted (4%)
+  aic_2024_02_open_sky_policy_cargo.pdf: 2 pages, 2 untexted (100%)
+  aic_2025_06_ground_handling_services.pdf: 13 pages, 2 untexted (15%)
+  icao_environment_report.pdf: 493 pages, 2 untexted (0%)
+  aic_2024_08_rcs_levy_revision.pdf: 2 pages, 1 untexted (50%)
+  aic_2025_12_tariff_noida_nia.pdf: 15 pages, 1 untexted (7%)
+  aic_2025_19_5g_radio_altimeters.pdf: 5 pages, 1 untexted (20%)
+  circular_air_nav_2024_01_installation.pdf: 5 pages, 1 untexted (20%)
+  circular_air_safety_2023_01_flight_data_analysis.pdf: 18 pages, 1 untexted (6%)

@@ -1,0 +1,3 @@
+OCR at 300 dpi on native-text pages (upper bound for real scans)
+tariff: 22 pages; numeric-token recall 284/484 = 0.587; word recall 3554/4246 = 0.837
+other: 40 pages; numeric-token recall 967/1428 = 0.677; word recall 11002/11322 = 0.972

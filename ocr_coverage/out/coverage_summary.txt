@@ -1,0 +1,11 @@
+Documents with untexted pages: 17
+Pages in them: 1191, untexted: 419
+
+                     before      after
+pages indexed          772       1175
+characters         2156264    3115338
+tables (default)        56         56
+chunks                6207       8967
+table chunks            85         85
+
+Diagnostic: validated tables PyMuPDF finds on the OCR'd pages with strategy='text': 376

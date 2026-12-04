@@ -1,0 +1,69 @@
+{'group': 'tariff', 'file': 'aic_2025_02_tariff_varanasi.pdf', 'page': 1, 'num_hit': 29, 'num_total': 29, 'word_hit': 154, 'word_total': 158}
+{'group': 'tariff', 'file': 'aic_2025_02_tariff_varanasi.pdf', 'page': 2, 'num_hit': 0, 'num_total': 0, 'word_hit': 1, 'word_total': 6}
+{'group': 'tariff', 'file': 'aic_2025_02_tariff_varanasi.pdf', 'page': 3, 'num_hit': 0, 'num_total': 0, 'word_hit': 0, 'word_total': 5}
+{'group': 'tariff', 'file': 'aic_2025_11_tariff_non_major_airports.pdf', 'page': 1, 'num_hit': 11, 'num_total': 24, 'word_hit': 90, 'word_total': 102}
+{'group': 'tariff', 'file': 'aic_2025_11_tariff_non_major_airports.pdf', 'page': 2, 'num_hit': 11, 'num_total': 13, 'word_hit': 16, 'word_total': 25}
+{'group': 'tariff', 'file': 'aic_2025_11_tariff_non_major_airports.pdf', 'page': 3, 'num_hit': 9, 'num_total': 12, 'word_hit': 65, 'word_total': 87}
+{'group': 'tariff', 'file': 'aic_2025_11_tariff_non_major_airports.pdf', 'page': 4, 'num_hit': 2, 'num_total': 2, 'word_hit': 60, 'word_total': 64}
+{'group': 'tariff', 'file': 'aic_2025_12_tariff_noida_nia.pdf', 'page': 2, 'num_hit': 16, 'num_total': 31, 'word_hit': 178, 'word_total': 256}
+{'group': 'tariff', 'file': 'aic_2025_12_tariff_noida_nia.pdf', 'page': 3, 'num_hit': 16, 'num_total': 46, 'word_hit': 228, 'word_total': 284}
+{'group': 'tariff', 'file': 'aic_2025_12_tariff_noida_nia.pdf', 'page': 4, 'num_hit': 9, 'num_total': 33, 'word_hit': 185, 'word_total': 219}
+{'group': 'tariff', 'file': 'aic_2025_12_tariff_noida_nia.pdf', 'page': 5, 'num_hit': 13, 'num_total': 19, 'word_hit': 398, 'word_total': 428}
+{'group': 'tariff', 'file': 'aic_2025_12_tariff_noida_nia.pdf', 'page': 6, 'num_hit': 9, 'num_total': 16, 'word_hit': 281, 'word_total': 307}
+{'group': 'tariff', 'file': 'aic_2025_12_tariff_noida_nia.pdf', 'page': 7, 'num_hit': 9, 'num_total': 13, 'word_hit': 142, 'word_total': 169}
+{'group': 'tariff', 'file': 'aic_2025_12_tariff_noida_nia.pdf', 'page': 8, 'num_hit': 13, 'num_total': 27, 'word_hit': 224, 'word_total': 301}
+{'group': 'tariff', 'file': 'aic_2025_12_tariff_noida_nia.pdf', 'page': 9, 'num_hit': 23, 'num_total': 38, 'word_hit': 255, 'word_total': 294}
+{'group': 'tariff', 'file': 'aic_2025_12_tariff_noida_nia.pdf', 'page': 10, 'num_hit': 18, 'num_total': 25, 'word_hit': 268, 'word_total': 300}
+{'group': 'tariff', 'file': 'aic_2025_12_tariff_noida_nia.pdf', 'page': 11, 'num_hit': 23, 'num_total': 43, 'word_hit': 160, 'word_total': 251}
+{'group': 'tariff', 'file': 'aic_2025_12_tariff_noida_nia.pdf', 'page': 12, 'num_hit': 17, 'num_total': 23, 'word_hit': 165, 'word_total': 207}
+{'group': 'tariff', 'file': 'aic_2025_12_tariff_noida_nia.pdf', 'page': 13, 'num_hit': 9, 'num_total': 19, 'word_hit': 179, 'word_total': 219}
+{'group': 'tariff', 'file': 'aic_2025_12_tariff_noida_nia.pdf', 'page': 14, 'num_hit': 11, 'num_total': 31, 'word_hit': 260, 'word_total': 304}
+{'group': 'tariff', 'file': 'aic_2025_12_tariff_noida_nia.pdf', 'page': 15, 'num_hit': 6, 'num_total': 10, 'word_hit': 94, 'word_total': 105}
+{'group': 'tariff', 'file': 'aic_2025_13_tariff_port_blair.pdf', 'page': 1, 'num_hit': 30, 'num_total': 30, 'word_hit': 151, 'word_total': 155}
+{'group': 'other', 'file': 'car_s2_c_p1_defect_recording_reporting.pdf', 'page': 4, 'num_hit': 13, 'num_total': 13, 'word_hit': 402, 'word_total': 403}
+{'group': 'other', 'file': 'car_s2_e_car145_maintenance_org_2025.pdf', 'page': 127, 'num_hit': 16, 'num_total': 18, 'word_hit': 374, 'word_total': 375}
+{'group': 'other', 'file': 'icao_environment_report.pdf', 'page': 482, 'num_hit': 10, 'num_total': 14, 'word_hit': 326, 'word_total': 362}
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+{'group': 'other', 'file': 'car_s2_l_car66_maintenance_engineer_licensing.pdf', 'page': 135, 'num_hit': 8, 'num_total': 23, 'word_hit': 317, 'word_total': 338}
+{'group': 'other', 'file': 'car_s2_e_camo_continuing_airworthiness_mgmt.pdf', 'page': 104, 'num_hit': 12, 'num_total': 13, 'word_hit': 201, 'word_total': 202}
+{'group': 'other', 'file': 'car_s2_e_camo_continuing_airworthiness_mgmt.pdf', 'page': 60, 'num_hit': 13, 'num_total': 14, 'word_hit': 217, 'word_total': 218}
+{'group': 'other', 'file': 'circular_air_safety_2023_01_flight_data_analysis.pdf', 'page': 5, 'num_hit': 80, 'num_total': 85, 'word_hit': 120, 'word_total': 122}
+{'group': 'other', 'file': 'icao_environment_report.pdf', 'page': 62, 'num_hit': 51, 'num_total': 52, 'word_hit': 227, 'word_total': 233}
+{'group': 'other', 'file': 'icao_environment_report.pdf', 'page': 214, 'num_hit': 28, 'num_total': 32, 'word_hit': 657, 'word_total': 658}
+{'group': 'other', 'file': 'car_s2_l_car66_maintenance_engineer_licensing.pdf', 'page': 179, 'num_hit': 20, 'num_total': 20, 'word_hit': 292, 'word_total': 300}
+{'group': 'other', 'file': 'circular_flight_crew_2025_01_medical.pdf', 'page': 2, 'num_hit': 8, 'num_total': 8, 'word_hit': 413, 'word_total': 419}
+{'group': 'other', 'file': 'icao_uas_guidance.pdf', 'page': 16, 'num_hit': 24, 'num_total': 24, 'word_hit': 283, 'word_total': 285}
+{'group': 'other', 'file': 'icao_gasp_global_safety_plan.pdf', 'page': 38, 'num_hit': 38, 'num_total': 40, 'word_hit': 716, 'word_total': 717}
+{'group': 'other', 'file': 'icao_doc9859_safety_management_manual.pdf', 'page': 27, 'num_hit': 6, 'num_total': 6, 'word_hit': 271, 'word_total': 271}
+{'group': 'other', 'file': 'icao_doc9859_safety_management_manual.pdf', 'page': 169, 'num_hit': 13, 'num_total': 13, 'word_hit': 394, 'word_total': 394}
+{'group': 'other', 'file': 'car_s2_e_camo_continuing_airworthiness_mgmt.pdf', 'page': 33, 'num_hit': 16, 'num_total': 17, 'word_hit': 245, 'word_total': 246}
+{'group': 'other', 'file': 'car_s2_l_car66_maintenance_engineer_licensing.pdf', 'page': 173, 'num_hit': 81, 'num_total': 85, 'word_hit': 118, 'word_total': 146}
+{'group': 'other', 'file': 'car_s2_e_car145_maintenance_org_2025.pdf', 'page': 71, 'num_hit': 12, 'num_total': 14, 'word_hit': 318, 'word_total': 319}
+{'group': 'other', 'file': 'car_s2_e_car145_maintenance_org_2025.pdf', 'page': 35, 'num_hit': 44, 'num_total': 46, 'word_hit': 120, 'word_total': 121}
+{'group': 'other', 'file': 'car_s2_e_camo_continuing_airworthiness_mgmt.pdf', 'page': 89, 'num_hit': 10, 'num_total': 11, 'word_hit': 178, 'word_total': 179}
+{'group': 'other', 'file': 'icao_gasp_global_safety_plan.pdf', 'page': 21, 'num_hit': 7, 'num_total': 8, 'word_hit': 352, 'word_total': 373}
+{'group': 'other', 'file': 'car_s2_e_car145_maintenance_org_2025.pdf', 'page': 95, 'num_hit': 19, 'num_total': 21, 'word_hit': 260, 'word_total': 262}
+{'group': 'other', 'file': 'car_s2_e_car145_maintenance_org_2025.pdf', 'page': 132, 'num_hit': 16, 'num_total': 18, 'word_hit': 288, 'word_total': 290}
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+{'group': 'other', 'file': 'car_s2_l_car66_maintenance_engineer_licensing.pdf', 'page': 158, 'num_hit': 23, 'num_total': 271, 'word_hit': 53, 'word_total': 56}
+{'group': 'other', 'file': 'car_s2_f_p14_microlight_aircraft.pdf', 'page': 15, 'num_hit': 17, 'num_total': 17, 'word_hit': 102, 'word_total': 104}
+{'group': 'other', 'file': 'icao_gasp_global_safety_plan.pdf', 'page': 18, 'num_hit': 0, 'num_total': 0, 'word_hit': 50, 'word_total': 50}
+{'group': 'other', 'file': 'car_s2_h_p2_aircraft_fuelling_procedures.pdf', 'page': 5, 'num_hit': 17, 'num_total': 17, 'word_hit': 379, 'word_total': 381}
+{'group': 'other', 'file': 'car_s2_e_car145_maintenance_org_2025.pdf', 'page': 155, 'num_hit': 13, 'num_total': 14, 'word_hit': 68, 'word_total': 69}
+{'group': 'other', 'file': 'icao_environment_report.pdf', 'page': 288, 'num_hit': 9, 'num_total': 9, 'word_hit': 588, 'word_total': 592}
+{'group': 'other', 'file': 'icao_environment_report.pdf', 'page': 309, 'num_hit': 17, 'num_total': 17, 'word_hit': 169, 'word_total': 170}
+{'group': 'other', 'file': 'circular_air_safety_2023_01_flight_data_analysis.pdf', 'page': 3, 'num_hit': 77, 'num_total': 82, 'word_hit': 113, 'word_total': 114}
+{'group': 'other', 'file': 'icao_environment_report.pdf', 'page': 343, 'num_hit': 7, 'num_total': 8, 'word_hit': 515, 'word_total': 519}
+{'group': 'other', 'file': 'car_s2_e_car145_maintenance_org_2025.pdf', 'page': 50, 'num_hit': 19, 'num_total': 21, 'word_hit': 345, 'word_total': 346}
+{'group': 'other', 'file': 'car_s2_e_car145_maintenance_org_2025.pdf', 'page': 24, 'num_hit': 39, 'num_total': 41, 'word_hit': 374, 'word_total': 375}
+{'group': 'other', 'file': 'circular_flight_crew_2025_01_training.pdf', 'page': 5, 'num_hit': 37, 'num_total': 48, 'word_hit': 308, 'word_total': 353}
+{'group': 'other', 'file': 'icao_environment_report.pdf', 'page': 466, 'num_hit': 11, 'num_total': 11, 'word_hit': 352, 'word_total': 354}
+{'group': 'other', 'file': 'circular_flight_crew_2025_01_medical.pdf', 'page': 4, 'num_hit': 26, 'num_total': 152, 'word_hit': 24, 'word_total': 111}
+{'group': 'other', 'file': 'icao_environment_report.pdf', 'page': 215, 'num_hit': 3, 'num_total': 3, 'word_hit': 14, 'word_total': 14}
+{'group': 'other', 'file': 'car_s2_l_car66_maintenance_engineer_licensing.pdf', 'page': 113, 'num_hit': 88, 'num_total': 101, 'word_hit': 105, 'word_total': 126}
+{'group': 'other', 'file': 'car_s2_e_car145_maintenance_org_2025.pdf', 'page': 114, 'num_hit': 19, 'num_total': 21, 'word_hit': 354, 'word_total': 355}
+OCR at 300 dpi on native-text pages (upper bound for real scans)
+tariff: 22 pages; numeric-token recall 284/484 = 0.587; word recall 3554/4246 = 0.837
+other: 40 pages; numeric-token recall 967/1428 = 0.677; word recall 11002/11322 = 0.972
