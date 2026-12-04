@@ -43,7 +43,7 @@ KS = (5, 10)
 def corpus(use_ocr: bool) -> list[dict]:
     chunks = []
     for pdf in list_pdfs():
-        alt = OCR_RAW / pdf.relative_to(RAW)
+        alt = OCR_RAW / pdf.resolve().relative_to(RAW)
         chunks += chunk_arm_a(alt if use_ocr and alt.exists() else pdf)
     out = as_dicts(chunks)
     for i, c in enumerate(out):  # global order, as in ingest

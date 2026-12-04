@@ -1,0 +1,4 @@
+Synthetic (index-derived) pool on OCR'd scanned pages: n=65, model qwen/qwen3.8-27b, run 2026-12-04. Hybrid retrieval, OCR index.
+
+@5: chunk hit 0.892 [0.79, 0.95]   page hit 0.923 [0.83, 0.97]
+@10: chunk hit 0.923 [0.83, 0.97]   page hit 0.938 [0.85, 0.98]
