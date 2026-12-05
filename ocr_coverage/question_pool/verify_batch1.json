@@ -1,0 +1,200 @@
+[
+ {
+  "qid": "S001",
+  "verdict": "ok",
+  "question": "Under DGCA's 2024 open sky policy for cargo, for how long can foreign ad hoc freighter charters operate into any Indian international airport without co-terminal rights?",
+  "answer_span": "three years",
+  "evidence_type": "prose",
+  "scan_quality": "clean",
+  "reason": "Para 2: 'for a period of three years from the date of issue of this AIC'; unique on page."
+ },
+ {
+  "qid": "S002",
+  "verdict": "ok",
+  "question": "If a foreign airline wants to run regular scheduled freighter services to India, what governs those operations instead of the open sky cargo policy?",
+  "answer_span": "Bilateral Air Service Agreement",
+  "evidence_type": "prose",
+  "scan_quality": "clean",
+  "reason": "Para 7 on p2: 'provisions of the Bilateral Air Service Agreement (ASA)'."
+ },
+ {
+  "qid": "S003",
+  "verdict": "ok",
+  "question": "From May 2024, how much is charged per departure on domestic scheduled flights to finance the regional connectivity (UDAN) fund?",
+  "answer_span": "6500",
+  "evidence_type": "prose",
+  "scan_quality": "clean",
+  "reason": "Para 2: 'from the existing rate of Rs. 6000/- to Rs. 6500/- per departure ... w.e.f. 01.05.2024'; '6500' occurs once."
+ },
+ {
+  "qid": "S004",
+  "verdict": "ok",
+  "question": "How many international passengers can the Varanasi airport terminal handle in its peak hour?",
+  "answer_span": "250",
+  "evidence_type": "table",
+  "scan_quality": "clean",
+  "reason": "Table 1 row 'Peak Hour Passengers Handling capacity': 'International: 250 Pax'; '250' occurs once."
+ },
+ {
+  "qid": "S005",
+  "verdict": "ok",
+  "question": "Up to what date did AERA's Order 09/2024-25 extend the existing Varanasi airport tariff?",
+  "answer_span": "March 31, 2025",
+  "evidence_type": "prose",
+  "scan_quality": "clean",
+  "reason": "Para 2.3.1: Order No. 09/2024-25 extended validity 'up to March 31, 2025'; span unique (other date on page is March 31, 2024)."
+ },
+ {
+  "qid": "S006",
+  "verdict": "edited",
+  "question": "Which stakeholders commented on the fair rate of return proposed for Varanasi airport's second control period?",
+  "answer_span": "AAI and FIA Fair Rate of Return for the Second Control Period",
+  "evidence_type": "table",
+  "scan_quality": "clean",
+  "reason": "NON-UNIQUE span: 'AAI and FIA' appears in 4 rows of Table 3 (True up, CAPEX/RAB, FRoR, O&M). Longer span is the FRoR row read left-to-right (stakeholder cell + component cell, both copied exactly); note it crosses a cell boundary, so it only matches row-wise OCR/linearisation. If the caller cannot accept a cross-cell span, drop this row."
+ },
+ {
+  "qid": "S007",
+  "verdict": "ok",
+  "question": "Under the hybrid till applied to Varanasi airport, what share of non-aeronautical revenue is used to subsidise aeronautical charges?",
+  "answer_span": "30%",
+  "evidence_type": "prose",
+  "scan_quality": "clean",
+  "reason": "Para 3.1.2: 'only 30% of the Non-aeronautical revenue is to be used for cross-subsidizing'; the second '30%' (s = 30%) has the same meaning, so the short span is acceptable."
+ },
+ {
+  "qid": "S008",
+  "verdict": "edited",
+  "question": "What percentage of the cargo subsidiary AAICLAS's revenue has AAI counted as aeronautical revenue at Varanasi?",
+  "answer_span": "revenue share of 30%",
+  "evidence_type": "prose",
+  "scan_quality": "clean",
+  "reason": "NON-UNIQUE span: '30%' also appears in para 3.4.1 (FIA: '30% Hybrid Till model') with a different meaning. Para 3.3.2 prints 'AAI has considered a revenue share of 30% from AAICLAS'; 'revenue share of 30%' is on one line and unique."
+ },
+ {
+  "qid": "S009",
+  "verdict": "ok",
+  "question": "What opening regulatory asset base, in crore rupees, did AERA accept for Varanasi airport for the first control period?",
+  "answer_span": "74.80",
+  "evidence_type": "prose",
+  "scan_quality": "clean",
+  "reason": "Decision No. 3: 'initial regulatory asset base for the 1st Control Period ... as INR 74.80 crores'; verified at 220 dpi."
+ },
+ {
+  "qid": "S010",
+  "verdict": "ok",
+  "question": "In the original first-control-period tariff order for Varanasi, how many domestic aircraft movements were approved for FY 2023-24?",
+  "answer_span": "26400",
+  "evidence_type": "table",
+  "scan_quality": "clean",
+  "reason": "Table 6 (approved in Tariff Order 59/2020-21), ATM Domestic, FY 2023-24 = '26400' (no comma, verified at 220 dpi); Table 5 value for same cell is 20,404, so the question's 'original tariff order/approved' wording correctly selects Table 6."
+ },
+ {
+  "qid": "S011",
+  "verdict": "ok",
+  "question": "In AERA's true-up of actual traffic at Varanasi, how many international aircraft movements were counted for FY 2023-24?",
+  "answer_span": "976",
+  "evidence_type": "table",
+  "scan_quality": "clean",
+  "reason": "Table 7 ATM International FY 2023-24 = '976' (verified at 220 dpi); para 4.3.7 confirms Table 7 is the traffic considered for true-up. AAI's submitted figure (1,316, Table 5) is on p27, not this page."
+ },
+ {
+  "qid": "S012",
+  "verdict": "ok",
+  "question": "When will AERA reconcile Varanasi's projected passenger and aircraft movement numbers for 2024-29 against actual traffic?",
+  "answer_span": "Third Control Period",
+  "evidence_type": "prose",
+  "scan_quality": "clean",
+  "reason": "Para 5.6.2: true up traffic 'while determining tariff for the Third Control Period'; span occurs once."
+ },
+ {
+  "qid": "S013",
+  "verdict": "ok",
+  "question": "What normative construction cost per square metre for terminal buildings did AERA set in its 2016 normative approach order?",
+  "answer_span": "65,000",
+  "evidence_type": "prose",
+  "scan_quality": "clean",
+  "reason": "Para iv.a: Order No. 07/2016-17 dated June 6, 2016 'considered normative cost of ₹65,000/- per Sqm. for Terminal Building'; verified at 220 dpi."
+ },
+ {
+  "qid": "S014",
+  "verdict": "edited",
+  "question": "According to AAI's comments on the new Varanasi terminal cost, how much of the road and footpath cost (Rs crore) did AERA count as aeronautical by applying its 90% terminal building ratio?",
+  "answer_span": "37.16",
+  "evidence_type": "table",
+  "scan_quality": "clean",
+  "reason": "Value '37.16' correct (row 'Road & Footpath', column 'COST-AERO (AERA)-90%', verified at 220 dpi). But this table sits inside AAI's stakeholder comment (para 6.5.2 quote, cf. p96) and reflects AERA's consultation-stage computation as presented by AAI, not a final AERA decision; question reworded so it does not read as AERA's final allowance."
+ },
+ {
+  "qid": "S015",
+  "verdict": "ok",
+  "question": "How much capitalisation (Rs crore) did AERA finally allow for the Varanasi runway extension package including PTT, apron and link taxiways?",
+  "answer_span": "237.53",
+  "evidence_type": "table",
+  "scan_quality": "clean",
+  "reason": "Table 56 row B1 i) 'Extension of Runway (includes PTT, Apron, Link Taxiways, etc.)', column 'Decided by the Authority (3)' = 237.53 (verified at 220 dpi); final decision table (para 6.7.12)."
+ },
+ {
+  "qid": "S016",
+  "verdict": "ok",
+  "question": "In AERA's year-wise schedule of asset capitalisation for Varanasi, how much (Rs crore) is expected to be capitalised in FY 2028-29?",
+  "answer_span": "1,559.01",
+  "evidence_type": "table",
+  "scan_quality": "clean",
+  "reason": "Year-wise projected Capitalisation of Assets, FY 2028-29 = '1,559.01' (verified at 220 dpi); unique."
+ },
+ {
+  "qid": "S017",
+  "verdict": "ok",
+  "question": "What was SBI's one-year MCLR as of 15 October 2024, which AERA used as the basis for Varanasi's cost of debt?",
+  "answer_span": "8.95%",
+  "evidence_type": "prose",
+  "scan_quality": "clean",
+  "reason": "Para 7.2.5: SBI one-year MCLR as on October 15, 2024 'stood at 8.95%' (verified at 220 dpi); unique."
+ },
+ {
+  "qid": "S018",
+  "verdict": "ok",
+  "question": "In its tariff proposal, what aeronautical share did AAI claim for allocating electrical repair and maintenance costs at Varanasi, instead of AERA's 90:10 split?",
+  "answer_span": "93.16",
+  "evidence_type": "prose",
+  "scan_quality": "clean",
+  "reason": "Para 9.5.5: TB ratio 90:10 'as against 93.16: 6.84 as submitted by AAI in the MYTP' (verified at 220 dpi); '93.16' unique."
+ },
+ {
+  "qid": "S019",
+  "verdict": "ok",
+  "question": "How much aeronautical income tax (Rs crore) did AERA allow for Varanasi airport in FY 2027-28?",
+  "answer_span": "35.52",
+  "evidence_type": "table",
+  "scan_quality": "clean",
+  "reason": "Table 76 (Aeronautical Taxation decided by the Authority), row 'Tax', FY 2027-28 = 35.52 (verified at 220 dpi); final decision table."
+ },
+ {
+  "qid": "S020",
+  "verdict": "edited",
+  "question": "At the consultation stage, what net aggregate revenue requirement (Rs crore) did AERA propose for Varanasi airport for FY 2026-27, after deducting 30% of non-aeronautical revenue?",
+  "answer_span": "131.51",
+  "evidence_type": "table",
+  "scan_quality": "clean",
+  "reason": "Value '131.51' correct (row 'Net ARR = (K= H - J)', FY 2026-27, verified at 220 dpi). But this is the continuation of Table 79 'ARR proposed by the Authority ... at Consultation Stage' (title on p144), not the final ARR; consultation figures differ from final ones elsewhere (e.g. FY 2027-28 tax 33.72 in Table 79 vs 35.52 final in Table 76). Unqualified question would expect the final ARR, so question now names the consultation stage."
+ },
+ {
+  "qid": "S021",
+  "verdict": "edited",
+  "question": "What domestic landing charge did AERA propose at the consultation stage for an A320 / B737-800 (79 MT) at Varanasi for FY 2027-28?",
+  "answer_span": "43641",
+  "evidence_type": "table",
+  "scan_quality": "degraded",
+  "reason": "Value '43641' correct (Landing Domestic, row 'A320 / B737-800 (Rs.)', column FY 2027-28, verified at 250 dpi). But the table is 'Tariff Proposed by AERA' quoted in FIA's comment (para 14.3.3 'Table A', p152), i.e. a consultation-stage proposal, not the final tariff set; question reworded. Evidence is a low-resolution embedded raster with blurred digits, so scan_quality set to degraded."
+ },
+ {
+  "qid": "S022",
+  "verdict": "ok",
+  "question": "Which body must give security clearance before a ground handling agency can be appointed at a non-AAI airport?",
+  "answer_span": "Bureau of Civil Aviation Security",
+  "evidence_type": "prose",
+  "scan_quality": "clean",
+  "reason": "Definition 1.1(c): GHA is an entity 'security cleared by the Bureau of Civil Aviation Security and duly appointed by the airport operator' (span wraps a line break after 'Aviation')."
+ }
+]

@@ -54,8 +54,9 @@ def corpus(use_ocr: bool) -> list[dict]:
 def load_pool() -> list[dict]:
     with open(POOL, encoding="utf-8-sig") as f:
         rows = [r for r in csv.DictReader(f) if r["question"].strip() and r["answer_span"].strip()
-                # review sheet: score only questions the author checked against the image
-                and r.get("review", "ok").strip().lower() in ("ok", "edited")]
+                # review sheet: score only questions checked against the image
+                # (ok/edited = author check, model-ok/model-edited = independent model check)
+                and r.get("review", "ok").strip().lower() in ("ok", "edited", "model-ok", "model-edited")]
     if not rows:
         sys.exit(f"No filled questions in {POOL}")
     return rows
@@ -90,6 +91,9 @@ def main() -> None:
                         "span_hit": int(any(gold and gold in normalize(h.text) for h in top)),
                         "page_hit": int(any(h.source_file == q["file"] and int(h.page_number) == int(q["page"])
                                             for h in top)),
+                        # strict: one chunk from the gold page that also contains the printed answer
+                        "strict_hit": int(any(h.source_file == q["file"] and int(h.page_number) == int(q["page"])
+                                              and gold and gold in normalize(h.text) for h in top)),
                     })
         del eng
 
@@ -98,20 +102,21 @@ def main() -> None:
         w.writeheader()
         w.writerows(results)
 
-    lines = [f"Human-written scanned-page pool: {len(pool)} questions "
+    lines = [f"Scanned-page pool ({POOL.name}): {len(pool)} questions "
              "(rate [95% Wilson interval])", ""]
     for name in ("BASE", "OCR"):
         for mode in MODES:
             for k in KS:
                 rs = [r for r in results if (r["index"], r["mode"], r["k"]) == (name, mode, k)]
-                lines.append(f"{name:4} {mode:6} @{k:<2}  span {wilson(sum(r['span_hit'] for r in rs), len(rs))}"
+                lines.append(f"{name:4} {mode:6} @{k:<2}  strict {wilson(sum(r['strict_hit'] for r in rs), len(rs))}"
+                             f"   span-anywhere {wilson(sum(r['span_hit'] for r in rs), len(rs))}"
                              f"   page {wilson(sum(r['page_hit'] for r in rs), len(rs))}")
         lines.append("")
     lines.append("OCR index, hybrid @5, by stratum:")
     for field in ("evidence_type", "scan_quality"):
         for val in sorted({r[field] for r in results}):
             rs = [r for r in results if (r["index"], r["mode"], r["k"]) == ("OCR", "hybrid", 5) and r[field] == val]
-            lines.append(f"  {field}={val:9} n={len(rs):3}  span {wilson(sum(r['span_hit'] for r in rs), len(rs))}"
+            lines.append(f"  {field}={val:9} n={len(rs):3}  strict {wilson(sum(r['strict_hit'] for r in rs), len(rs))}"
                          f"   page {wilson(sum(r['page_hit'] for r in rs), len(rs))}")
     (OUT / "scanned_pool_summary.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
     print("\n".join(lines))

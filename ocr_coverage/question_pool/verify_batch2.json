@@ -1,0 +1,200 @@
+[
+ {
+  "qid": "S023",
+  "verdict": "edited",
+  "question": "What level of foreign ownership of its paid-up capital bars a ground handling agency from working at a civil enclave?",
+  "answer_span": "fifty percent or more",
+  "evidence_type": "prose",
+  "scan_quality": "clean",
+  "reason": "Span 'fifty percent or more' verified in para 2.6 and unique. Question leaked the answer ('half or more foreign-owned') and was a compound yes/no + threshold; rephrased to ask only for the threshold."
+ },
+ {
+  "qid": "S024",
+  "verdict": "ok",
+  "question": "Up to what date can the ad hoc aeronautical tariff set by AERA for Noida International Airport stay in force at the latest?",
+  "answer_span": "31.03.2026",
+  "evidence_type": "prose",
+  "scan_quality": "clean",
+  "reason": "'31.03.2026' verified, single occurrence; question unambiguous."
+ },
+ {
+  "qid": "S025",
+  "verdict": "ok",
+  "question": "How much aviation fuel storage capacity does IOCL operate at Port Blair International Airport?",
+  "answer_span": "989KL",
+  "evidence_type": "prose",
+  "scan_quality": "clean",
+  "reason": "'989KL' verified at 250 dpi (no space before KL), para 1.3.4; unique."
+ },
+ {
+  "qid": "S026",
+  "verdict": "ok",
+  "question": "Under which rule of the Aircraft Rules, 1937 is the passenger service fee that AERA determines levied?",
+  "answer_span": "Rule 88",
+  "evidence_type": "prose",
+  "scan_quality": "clean",
+  "reason": "'Rule 88' verified in 2.1.1(c); unique (16.2 on a different page cites rule 89)."
+ },
+ {
+  "qid": "S027",
+  "verdict": "ok",
+  "question": "On what date did AERA receive AAI's counter comments, which closed the stakeholder consultation for the Port Blair tariff order?",
+  "answer_span": "August 26, 2025",
+  "evidence_type": "prose",
+  "scan_quality": "clean",
+  "reason": "'August 26, 2025' verified in 2.3.11 (line break after '26,'); other August dates on page (18, 28, 04) are distinct."
+ },
+ {
+  "qid": "S028",
+  "verdict": "ok",
+  "question": "In the Port Blair pre-control period true-up, what was the total capex (planned plus unplanned) that AAI actually incurred in FY 2024-25, in Rs crore?",
+  "answer_span": "5.93",
+  "evidence_type": "table",
+  "scan_quality": "clean",
+  "reason": "'5.93' verified at 220 dpi in row 'Total CAPEX incurred (A+B)', column 'Actual CAPEX incurred by AAI in FY 2024-25'; unique."
+ },
+ {
+  "qid": "S029",
+  "verdict": "ok",
+  "question": "What depreciation on terminal buildings for FY 2024-25 did AERA propose at consultation stage for the Port Blair pre-control period true-up (Rs crore)?",
+  "answer_span": "17.70",
+  "evidence_type": "table",
+  "scan_quality": "clean",
+  "reason": "'17.70' verified in Table 11 row 'Terminal Buildings', only one period column (FY 2024-25); unique."
+ },
+ {
+  "qid": "S030",
+  "verdict": "ok",
+  "question": "How much did AAI report as power expenses at Port Blair airport for FY 2024-25 in its O&M submission (Rs crore)?",
+  "answer_span": "7.99",
+  "evidence_type": "table",
+  "scan_quality": "clean",
+  "reason": "'7.99' verified in Table 15 row 'Power Expenses', FY 2024-25; unique."
+ },
+ {
+  "qid": "S031",
+  "verdict": "ok",
+  "question": "According to the ICMAI study report of May 7, 2025, what CHQ/RHQ expense allocation applies to Port Blair airport for FY 2024-25 (Rs crore)?",
+  "answer_span": "7.61",
+  "evidence_type": "table",
+  "scan_quality": "clean",
+  "reason": "'7.61' verified in Table 17 row 'CHQ and RHQ expense allocation as per ICMAI study report dated May 7, 2025'; unique."
+ },
+ {
+  "qid": "S032",
+  "verdict": "ok",
+  "question": "What fair rate of return did AERA finally adopt when truing up Port Blair airport's pre-control period?",
+  "answer_span": "12.21%",
+  "evidence_type": "prose",
+  "scan_quality": "clean",
+  "reason": "'12.21%' verified in 4.11.4 (Authority's decisions); unique."
+ },
+ {
+  "qid": "S033",
+  "verdict": "ok",
+  "question": "How much capex did AAI propose for plant and machinery at Port Blair for the First Control Period (Rs crore)?",
+  "answer_span": "41.52",
+  "evidence_type": "table",
+  "scan_quality": "clean",
+  "reason": "'41.52' verified in Table 31 row 'Plant & Machinery', column Amount; unique."
+ },
+ {
+  "qid": "S034",
+  "verdict": "ok",
+  "question": "In AERA's consultation-stage depreciation proposal for Port Blair's First Control Period, what is the depreciation on the operational boundary wall in FY 2029-30 (Rs crore)?",
+  "answer_span": "2.32",
+  "evidence_type": "table",
+  "scan_quality": "clean",
+  "reason": "'2.32' verified at 220 dpi in Table 36 row 'Boundary Wall -Operational', column FY 2029-30; the AAI table tail at page top has no such row/value."
+ },
+ {
+  "qid": "S035",
+  "verdict": "ok",
+  "question": "When was the CSIR-CRRI report on mitigating foreign object debris on the rigid pavement at Port Blair's VSI Airport published?",
+  "answer_span": "January, 2018",
+  "evidence_type": "prose",
+  "scan_quality": "degraded",
+  "reason": "'January, 2018' verified on the photographed report cover (comma present); degraded is correct."
+ },
+ {
+  "qid": "S036",
+  "verdict": "ok",
+  "question": "During reconstruction of the existing apron at Port Blair, how many parking bays did AAI commit to keep available for operations at all times?",
+  "answer_span": "06 nos.",
+  "evidence_type": "prose",
+  "scan_quality": "clean",
+  "reason": "'06 nos.' verified in item (m) ('minimum 06 nos. of parking bays'); unique."
+ },
+ {
+  "qid": "S037",
+  "verdict": "ok",
+  "question": "What cost of equity did AERA propose for Port Blair International Airport when working out the fair rate of return for the First Control Period?",
+  "answer_span": "15.18%",
+  "evidence_type": "prose",
+  "scan_quality": "clean",
+  "reason": "'15.18%' verified in 7.2.7 (consultation-stage proposal, matching 'propose' in question); unique."
+ },
+ {
+  "qid": "S038",
+  "verdict": "ok",
+  "question": "What share of the ARR did AAI propose in its MYTP to defer to the next control period at Port Blair, to ease the burden on passengers?",
+  "answer_span": "38%",
+  "evidence_type": "prose",
+  "scan_quality": "clean",
+  "reason": "'38%' verified in italic AAI response ('proposed to carry forward 38% of ARR in next control period'); unique."
+ },
+ {
+  "qid": "S039",
+  "verdict": "ok",
+  "question": "Which table of the Port Blair tariff order sets out the ARR and yield AERA decided for the First Control Period?",
+  "answer_span": "Table 59",
+  "evidence_type": "prose",
+  "scan_quality": "clean",
+  "reason": "'Table 59' verified in 13.5.1; other table numbers on page (47, 52, 55, 64) differ."
+ },
+ {
+  "qid": "S040",
+  "verdict": "ok",
+  "question": "From what date does AERA's Port Blair First Control Period tariff order take effect?",
+  "answer_span": "16th September 2025",
+  "evidence_type": "prose",
+  "scan_quality": "clean",
+  "reason": "Verified para 16.4 '16th September 2025' with superscript 'th'; only occurrence on page. Matching should tolerate '16 th'/'16th'."
+ },
+ {
+  "qid": "S041",
+  "verdict": "ok",
+  "question": "Beyond the first four hours, what is the fixed base amount of the international parking charge at Port Blair for an aircraft weighing above 50 MT up to 100 MT during April 2028 - March 2029 (in Rs)?",
+  "answer_span": "1,295.00",
+  "evidence_type": "table",
+  "scan_quality": "clean",
+  "reason": "'1,295.00' verified at 250 dpi in Table 68 (International ATM, beyond first four hours), row 'Above 50 to 100 MT', column 'April 1, 2028 to March 31, 2029'; unique."
+ },
+ {
+  "qid": "S042",
+  "verdict": "ok",
+  "question": "What user development fee applies to an international embarking passenger at Port Blair for tickets in the April 2029 - March 2030 period (Rs)?",
+  "answer_span": "770",
+  "evidence_type": "table",
+  "scan_quality": "clean",
+  "reason": "'770' verified at 220 dpi in UDF table 'April 1, 2029 to March 31, 2030', Embarking / International; unique."
+ },
+ {
+  "qid": "S043",
+  "verdict": "ok",
+  "question": "Which ICAO document and chapter does the DGCA eye-disorder circular point to for acceptable visual standards?",
+  "answer_span": "ICAO Annex 1 chapter 6",
+  "evidence_type": "prose",
+  "scan_quality": "clean",
+  "reason": "'ICAO Annex 1 chapter 6' verified in Note after 2.5; unique. Slight scan skew but text crisp, clean is fine."
+ },
+ {
+  "qid": "S044",
+  "verdict": "ok",
+  "question": "After prophylactic laser iridotomy for narrow-angle glaucoma, how long must a licence holder wait before being considered fit for duties?",
+  "answer_span": "04 weeks",
+  "evidence_type": "prose",
+  "scan_quality": "clean",
+  "reason": "'04 weeks' verified in 9.5(iii); other durations on page (03 years, 03 months, 02 years) differ."
+ }
+]

@@ -1,0 +1,21 @@
+Scanned-page pool (questions_REVIEW.csv): 64 questions (rate [95% Wilson interval])
+
+BASE hybrid @5   strict 0.000 [0.00, 0.06]   span-anywhere 0.078 [0.03, 0.17]   page 0.000 [0.00, 0.06]
+BASE hybrid @10  strict 0.000 [0.00, 0.06]   span-anywhere 0.078 [0.03, 0.17]   page 0.000 [0.00, 0.06]
+BASE dense  @5   strict 0.000 [0.00, 0.06]   span-anywhere 0.062 [0.02, 0.15]   page 0.000 [0.00, 0.06]
+BASE dense  @10  strict 0.000 [0.00, 0.06]   span-anywhere 0.062 [0.02, 0.15]   page 0.000 [0.00, 0.06]
+BASE sparse @5   strict 0.000 [0.00, 0.06]   span-anywhere 0.078 [0.03, 0.17]   page 0.000 [0.00, 0.06]
+BASE sparse @10  strict 0.000 [0.00, 0.06]   span-anywhere 0.078 [0.03, 0.17]   page 0.000 [0.00, 0.06]
+
+OCR  hybrid @5   strict 0.516 [0.40, 0.63]   span-anywhere 0.594 [0.47, 0.71]   page 0.766 [0.65, 0.85]
+OCR  hybrid @10  strict 0.594 [0.47, 0.71]   span-anywhere 0.703 [0.58, 0.80]   page 0.875 [0.77, 0.94]
+OCR  dense  @5   strict 0.453 [0.34, 0.57]   span-anywhere 0.547 [0.43, 0.66]   page 0.703 [0.58, 0.80]
+OCR  dense  @10  strict 0.516 [0.40, 0.63]   span-anywhere 0.641 [0.52, 0.75]   page 0.828 [0.72, 0.90]
+OCR  sparse @5   strict 0.531 [0.41, 0.65]   span-anywhere 0.625 [0.50, 0.73]   page 0.766 [0.65, 0.85]
+OCR  sparse @10  strict 0.578 [0.46, 0.69]   span-anywhere 0.688 [0.57, 0.79]   page 0.844 [0.74, 0.91]
+
+OCR index, hybrid @5, by stratum:
+  evidence_type=prose     n= 38  strict 0.737 [0.58, 0.85]   page 0.789 [0.64, 0.89]
+  evidence_type=table     n= 26  strict 0.192 [0.09, 0.38]   page 0.731 [0.54, 0.86]
+  scan_quality=clean     n= 60  strict 0.533 [0.41, 0.65]   page 0.750 [0.63, 0.84]
+  scan_quality=degraded  n=  4  strict 0.250 [0.05, 0.70]   page 1.000 [0.51, 1.00]

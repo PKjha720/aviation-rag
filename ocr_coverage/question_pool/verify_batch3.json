@@ -1,0 +1,209 @@
+[
+  {
+    "qid": "S045",
+    "verdict": "ok",
+    "question": "For a Class II (SPL/PPL) medical applicant graded colour-defective unsafe (CP IV), what is the aeromedical disposal?",
+    "answer_span": "FIT for day time flying only",
+    "evidence_type": "table",
+    "scan_quality": "clean",
+    "reason": "Verified at 230 dpi: CP IV row / CLASS II (SPL & PPL) cell reads 'FIT for day / time flying only' (cell line-wrap only). Row and column both named; unique."
+  },
+  {
+    "qid": "S046",
+    "verdict": "ok",
+    "question": "According to the epidemiological data cited in the DGCA hypertension AIC, what share of Indians aged 60 and above have hypertension?",
+    "answer_span": "48.4%",
+    "evidence_type": "prose",
+    "scan_quality": "clean",
+    "reason": "Verified: '48.4%' in individuals aged 60 years or above; unique on page."
+  },
+  {
+    "qid": "S047",
+    "verdict": "ok",
+    "question": "On 24-hour ambulatory BP monitoring, what is the night-time (asleep) average systolic threshold for diagnosing hypertension in aircrew?",
+    "answer_span": "120",
+    "evidence_type": "table",
+    "scan_quality": "clean",
+    "reason": "Verified: Table 'Asleep (night-time) average' = underlined-'>'120 and/ or >70 mmHg. '120' occurs once on page; row and systolic component named."
+  },
+  {
+    "qid": "S048",
+    "verdict": "ok",
+    "question": "If a licence holder's antihypertensive drug or dose is changed, for how long are they held temporarily unfit before review?",
+    "answer_span": "two (02) weeks",
+    "evidence_type": "prose",
+    "scan_quality": "clean",
+    "reason": "Verified para (iv) Change of drug or dosage. 'two (02) weeks' occurs twice (unfit for / reviewed after), both the same duration, so no conflicting meaning."
+  },
+  {
+    "qid": "S049",
+    "verdict": "ok",
+    "question": "By what deadline must operators in Indian airspace complete the radio altimeter retrofit for 5G C-band tolerance?",
+    "answer_span": "31st December 2027",
+    "evidence_type": "prose",
+    "scan_quality": "clean",
+    "reason": "Verified at 250 dpi: bold 'on or before 31st December 2027' with 'st' inline (not superscript)."
+  },
+  {
+    "qid": "S050",
+    "verdict": "edited",
+    "question": "In the checklist of current AICs, what is the issue date of the 1985 circular on carrying animals and birds by air?",
+    "answer_span": "24-06-1985",
+    "evidence_type": "table",
+    "scan_quality": "degraded",
+    "reason": "Answer verified (row 09/1985, Date 24-06-1985, 'Carriage of animals/birds etc. by air.'). Changed scan_quality: page has heavy show-through of the reverse side, dark over the header and upper half and faint in the table."
+  },
+  {
+    "qid": "S051",
+    "verdict": "ok",
+    "question": "On what date was the 2021 AIC on operating the Boeing 737 Max in Indian airspace issued?",
+    "answer_span": "26.08.2021",
+    "evidence_type": "table",
+    "scan_quality": "clean",
+    "reason": "Verified row 12/2021 '26.08.2021' 'Order - Operation of Boeing 737 Max aircraft in Indian airspace'. Mild show-through only."
+  },
+  {
+    "qid": "S052",
+    "verdict": "edited",
+    "question": "When was the 2025 AIC determining aeronautical tariff for Veer Savarkar International Airport, Port Blair (first control period) issued?",
+    "answer_span": "12.09.2025",
+    "evidence_type": "table",
+    "scan_quality": "degraded",
+    "reason": "Answer verified (row 13/2025, 12.09.2025, Veer Savarkar Intl Airport Port Blair first control period). Changed scan_quality: visible show-through of the reverse-side text across the table rows and the lower half."
+  },
+  {
+    "qid": "S053",
+    "verdict": "ok",
+    "question": "For an essential object in a vertiport stand protection area located at 0.75 D or more from the stand centre, above what height over the central zone plane must it not protrude?",
+    "answer_span": "25 cm",
+    "evidence_type": "prose",
+    "scan_quality": "clean",
+    "reason": "Verified 7.3.6.8(b): '25 cm' above the plane of the central zone (sloping 5 per cent); (a) uses '5 cm', which does not contain '25 cm', so the span is unique."
+  },
+  {
+    "qid": "S054",
+    "verdict": "ok",
+    "question": "What minimum length is required for the wind direction indicator (windsock) at an elevated vertiport?",
+    "answer_span": "1.2 m",
+    "evidence_type": "table",
+    "scan_quality": "clean",
+    "reason": "Verified Table 3, Length / Elevated vertiports = '1.2 m'; figure has '1.2 s' (different unit), so the span is unique."
+  },
+  {
+    "qid": "S055",
+    "verdict": "edited",
+    "question": "In the vertiport marking example where the TLOF is a painted paved octagon (at 1 Design D), how wide should the continuous yellow TDPM circle be?",
+    "answer_span": "0.5-1m",
+    "evidence_type": "prose",
+    "scan_quality": "clean",
+    "reason": "Span confirmed at 600 dpi: '(0.5-1m wide)' uses an ASCII hyphen with no spaces and no space before 'm', so the span '0.5-1m' is exact. Question was wrong: the p30 bullets continue Example 4 from p29, which is 'marking a FATO on a paved surface'; the natural-surface example is Example 3 on p29. Also, p29 has the same '(0.5-1m wide)' TDPM text for Examples 2 and 3, so the question was reworded to the p30-only painted paved octagon TLOF example. Caution: the value is duplicated on p29."
+  },
+  {
+    "qid": "S056",
+    "verdict": "ok",
+    "question": "How long does a DGCA Vertiport Authorization remain valid unless surrendered, suspended or cancelled?",
+    "answer_span": "05 years",
+    "evidence_type": "prose",
+    "scan_quality": "clean",
+    "reason": "Verified 11.3.11 'valid for a period of 05 years'; unique."
+  },
+  {
+    "qid": "S057",
+    "verdict": "ok",
+    "question": "In what form(s) must a vertiport operator submit its Operations Manual with the authorization application?",
+    "answer_span": "a physical and a soft copy",
+    "evidence_type": "prose",
+    "scan_quality": "clean",
+    "reason": "Verified Attachment-1 A.a 'submit a physical and a soft copy each'."
+  },
+  {
+    "qid": "S058",
+    "verdict": "ok",
+    "question": "Which paragraph of the vertiport advisory circular should the operations manual refer to for declared distances?",
+    "answer_span": "Para 6.1",
+    "evidence_type": "prose",
+    "scan_quality": "clean",
+    "reason": "Verified 4.2.12 'Declared distances as mentioned in Para 6.1 of the ADAC'."
+  },
+  {
+    "qid": "S059",
+    "verdict": "ok",
+    "question": "Under which CAR must a vertiport operator establish its safety management system?",
+    "answer_span": "CAR Section 1 Series C Part I",
+    "evidence_type": "prose",
+    "scan_quality": "clean",
+    "reason": "Verified 5.12 'as per CAR Section 1 Series C Part I' (capital I)."
+  },
+  {
+    "qid": "S060",
+    "verdict": "ok",
+    "question": "What is the form designation for applying for vertiport site clearance?",
+    "answer_span": "FORM CA (V)-1",
+    "evidence_type": "prose",
+    "scan_quality": "clean",
+    "reason": "Verified page header 'FORM CA (V)-1' above 'APPLICATION FOR VERTIPORT SITE CLEARANCE'. The header is outside the form table, so prose is acceptable."
+  },
+  {
+    "qid": "S061",
+    "verdict": "ok",
+    "question": "How often should controlled corrective maintenance be recorded in the aviation MET instrument inspection register?",
+    "answer_span": "Quarterly",
+    "evidence_type": "prose",
+    "scan_quality": "clean",
+    "reason": "Verified para 6: 'Fortnightly preventive maintenance and Quarterly controlled corrective maintenance records' (capital Q); unique."
+  },
+  {
+    "qid": "S062",
+    "verdict": "ok",
+    "question": "For a CAT I localizer, what is the sensitive area length X_s for very large aircraft (20-25 m height) with a large antenna aperture?",
+    "answer_span": "1100 m",
+    "evidence_type": "table",
+    "scan_quality": "clean",
+    "reason": "Verified CAT I LLZ table: Sensitive area CAT I Xs, 20 m<H<=25 m Very large aircraft, Large aperture = '1100 m' (Medium = 1300 m). Unique."
+  },
+  {
+    "qid": "S063",
+    "verdict": "ok",
+    "question": "For CAT III localizer operations, what is the sensitive area length X_s for medium aircraft (6-14 m height) with a medium antenna aperture?",
+    "answer_span": "900 m",
+    "evidence_type": "table",
+    "scan_quality": "clean",
+    "reason": "Verified CAT III table: Sensitive area CAT III Xs, 6 m<H<=14 m Medium aircraft, Medium aperture = '900 m' (Large = No sensitive area). Unique."
+  },
+  {
+    "qid": "S064",
+    "verdict": "ok",
+    "question": "For a glide path in other (non-parallel/perpendicular) orientations, what is the CAT II/III critical area X dimension for very large aircraft with a null-reference glide path?",
+    "answer_span": "1410 m",
+    "evidence_type": "table",
+    "scan_quality": "clean",
+    "reason": "Verified other-orientations GP table: CAT II/III critical area X, Very Large aircraft, Null-ref = '1410 m' (M-array 672 m). Unique. Faint show-through only."
+  },
+  {
+    "qid": "S065",
+    "verdict": "ok",
+    "question": "What is the date of Revision 1 of DGCA Air Safety Circular 02/2023 on the Flight Data Analysis Programme?",
+    "answer_span": "22.09.2023",
+    "evidence_type": "prose",
+    "scan_quality": "clean",
+    "reason": "Verified 'Revision 1, Dated- 22.09.2023'; the page title reads Air Safety Circular 02/2023 even though the filename says 2023_01. Original date 27.02.2023 is distinct. Light show-through only."
+  },
+  {
+    "qid": "S066",
+    "verdict": "drop",
+    "question": "",
+    "answer_span": "",
+    "evidence_type": "",
+    "scan_quality": "clean",
+    "reason": "Confirmed back cover: ISBN 978-92-9258-552-5 barcode only, no answerable content."
+  },
+  {
+    "qid": "S067",
+    "verdict": "drop",
+    "question": "",
+    "answer_span": "",
+    "evidence_type": "",
+    "scan_quality": "clean",
+    "reason": "Confirmed back cover: ISBN 978-92-9275-702-1 barcode only, no answerable content."
+  }
+]
