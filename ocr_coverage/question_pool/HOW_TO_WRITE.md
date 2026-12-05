@@ -24,3 +24,19 @@ For each question I will report:
 - **Miss caused by OCR:** the gap between those two, which tells us how often OCR found the right page but corrupted the number (for example "₹ 97.61" read as "7 97.61").
 
 Before OCR every one of these questions is a guaranteed miss, because none of these pages is in the index. That difference is the coverage-adjusted recall argument.
+
+## Update (5 Dec 2026): a model-drafted pool is ready for you to REVIEW
+
+`questions_REVIEW.csv` has 65 questions, one per page, drafted by an AI model from the page images only (it never saw the OCR text). Two pages were skipped because they are barcode-only back covers. Your job is to **check, not write**. That takes roughly 15 minutes per 20 questions.
+
+For each row, open the PNG in `image` and fill the `review` column:
+- `ok`: the question makes sense, the page answers it, and `answer_span` is exactly what is printed.
+- `edited`: you fixed the question or the span. Edit them in place.
+- `drop`: it is wrong or unanswerable.
+
+**Check these first:**
+- **S055 is marked `uncertain`:** the dash in "0.5-1m" may be a hyphen or an en dash.
+- **S007 and S008:** "30%" appears several times on each page. Narrow the span to something unique, or drop the row.
+- **S006:** "AAI and FIA" appears in several rows of that table. Narrow it or drop it.
+
+Only rows marked `ok` or `edited` are scored. The paper reports this pool as "drafted by a multimodal model from page images and verified by an author". Never call it human-written.

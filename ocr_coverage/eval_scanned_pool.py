@@ -53,7 +53,9 @@ def corpus(use_ocr: bool) -> list[dict]:
 
 def load_pool() -> list[dict]:
     with open(POOL, encoding="utf-8-sig") as f:
-        rows = [r for r in csv.DictReader(f) if r["question"].strip() and r["answer_span"].strip()]
+        rows = [r for r in csv.DictReader(f) if r["question"].strip() and r["answer_span"].strip()
+                # review sheet: score only questions the author checked against the image
+                and r.get("review", "ok").strip().lower() in ("ok", "edited")]
     if not rows:
         sys.exit(f"No filled questions in {POOL}")
     return rows
