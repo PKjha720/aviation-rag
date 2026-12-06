@@ -137,7 +137,7 @@ Three distinct forms of evidence loss, all occurring before any retrieval compon
 | Failure | Scale | Status |
 |---|---|---|
 | Tables flattened into prose by `get_text("text")` | 368 table-derived chunks after the fix | **Fixed** — extracted via `find_tables()`, emitted as markdown, flagged `is_table` |
-| Pages that are scanned images with no text layer | 419 / 1,969 pages (21.3%) | **Open** — needs OCR |
+| Pages that are scanned images with no text layer | 419 / 1,969 pages (21.3%) | **Open in the deployed index** — an OCR experiment on branch [`exp/ocr-coverage`](https://github.com/PKjha720/aviation-rag/tree/exp/ocr-coverage) indexed 403 of them (page coverage 78.7% → 99.2%), but no scanned table entered the index as a table |
 | Documents contributing zero chunks | 4 of 43 PDFs (30 pages) | **Open** — fully scanned |
 
 The four absent documents are `aic_2024_02_open_sky_policy_cargo`, `aic_2025_15_ophthalmological_disorders`, `aic_2025_16_hypertension_civil_aircrew`, and `aic_2026_01_aic_01_of_2026`. Two more — the Varanasi and Port Blair airport tariff schedules, 317 pages between them — are over 80% scanned, despite being the most table-dense sources in the corpus. The system has never been able to answer a question about either.
@@ -157,7 +157,7 @@ Read these before citing any number above.
 - **Synthetic evaluation only.** Questions are LLM-generated from sampled chunks; ground truth is the source chunk, which favours retrievers matching surface wording. Real-world figures on naturalistic queries would be lower.
 - **No generation-quality evaluation.** Faithfulness, hallucination rate and citation accuracy are unmeasured — the LLM-judge stage is disabled by default to stay within API quota. (The `answer_accuracy` column has therefore been removed from the released result files; with the judge off it only duplicated `recall_at_5`.)
 - **n = 40 per slice.** The table-vs-prose gaps are significant. The per-category figures (n = 20) are not.
-- **21% of the corpus is unreadable.** Until OCR is added, any claim about coverage of Indian aviation regulation is a claim about the text-layer subset.
+- **21% of the corpus is unreadable in the deployed index.** The OCR experiment (branch `exp/ocr-coverage`) is not merged; until it is, any claim about coverage of Indian aviation regulation is a claim about the text-layer subset.
 - **No external baseline.** Configurations are compared against each other, not against a LangChain pipeline or a commercial search tool.
 - **No domain fine-tuning.** Embedding model and reranker are both off-the-shelf.
 - **Single-annotator benchmark.** No inter-annotator agreement metrics.
@@ -236,7 +236,7 @@ eval_results/       benchmark, per-query results, charts
 
 ## Next steps
 
-1. **OCR the 419 scanned pages.** Largest single coverage gain available.
+1. **Merge the OCR pass and make scanned tables retrievable as tables.** The `exp/ocr-coverage` experiment recovers 403 of the 419 scanned pages as text, but table structure is still lost.
 2. **Human-written benchmark with matched question styles**, to remove the confound above.
 3. **Structure-aware table encoding.** The dense-retrieval gap (0.500 vs 0.875) is the sharpest signal here and points at linearisation schemes that preserve header–value binding, or encoders trained with table structure as an explicit signal.
 4. **NLI-based faithfulness gate** between retrieval and generation.
