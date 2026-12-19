@@ -9,6 +9,8 @@ Hybrid retrieval-augmented generation over Indian civil aviation regulation — 
 
 **Paper:** *AeroRAG: Hybrid Retrieval over Civil Aviation Regulations and the Table Evidence Lost at Ingestion* — [10.5281/zenodo.22382809](https://doi.org/10.5281/zenodo.22382809) (concept DOI, resolves to the latest version; v2 carries an erratum on the table/prose result)
 
+**Accepted paper:** *What Our Benchmark Could Not See: Testing a RAG System over Indian Aviation Regulations*. Accepted, to appear in the GenAI&SE 2027 workshop at ISEC 2027, Mumbai (ACM). The question pools and analysis scripts it uses are in `eval_results/` and `ablation/`.
+
 ---
 
 ## TL;DR
